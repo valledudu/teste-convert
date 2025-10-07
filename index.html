@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="syle.css">
+  <title>Conversão Rápida</title>
+</head>
+<body>
+  <<header>
+    <h1>Conversão rápida</h1>
+    <p>Converte medidas de vários tipos</p>
+  </header>
+
+  <main class="conversores">
+    <!-- Moeda -->
+    <section class="conversor" data-tipo="moeda">
+      <h2>Moeda</h2>
+      <label>Quero converter:</label>
+      <input type="number" class="valor-input" value="1">
+      <select class="de-unidade">
+        <option value="EUR">Euro (EUR)</option>
+        <option value="USD">Dólar (USD)</option>
+        <option value="BRL">Real (BRL)</option>
+      </select>
+      <label>Para:</label>
+      <select class="para-unidade">
+        <option value="USD">Dólar (USD)</option>
+        <option value="EUR">Euro (EUR)</option>
+        <option value="JPY">Iene (JPY)</option>
+        <option value="AUD">Dólar Australiano (AUD)</option>
+      </select>
+      <input type="button" class="converter-btn" value="Converter">
+      <div class="resultado">
+        <input type="text" class="resultado-input" readonly value="Resultado aparecerá aqui">
+      </div>  
+    </section>
+
+    <!-- Comprimento -->
+     <!-- Comprimento -->
+    <section class="conversor" data-tipo="comprimento">
+      <h2>Comprimento</h2>
+      <label>Quero converter:</label>
+      <input type="number" class="valor-input" value="1">
+      <select class="de-unidade">
+        <option value="MI">Milha (mi)</option>
+        <option value="M">Metro (m)</option>
+        <option value="KM">Quilômetro (km)</option>
+        <option value="CM">Centímetro (cm)</option>
+      </select>
+      <label>Para:</label>
+      <select class="para-unidade"> 
+        <option value="M">Metro (m)</option>
+        <option value="KM">Quilômetro (km)</option>
+        <option value="CM">Centímetro (cm)</option>
+        <option value="MI">Milha (mi)</option>
+      </select>
+      <input type="button" class="converter-btn" value="Converter">
+      <div class="resultado">
+        <input type="text" class="resultado-input" readonly value="">
+      </div>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+
+
+    <!-- Volume -->
+    <section class="conversor">
+      <h2>Volume</h2>
+      <label>Quero converter:</label>
+      <input type="number" value="1">
+      <select>
+        <option>Galão (gal)</option>
+        <option>Litro (l)</option>
+      </select>
+      <label>Para:</label>
+      <select>
+        <option>Litro (l)</option>
+        <option>Mililitro (ml)</option>
+      </select>
+      <input type="button" class="converter" value="Converter" onclick="converter(this)">
+      <div class="resultado">
+        <input type="text" value="aqui">
+      </div>
+      <a href="#">Não sei</a>
+    </section>
+
+    <!-- Massa -->
+    <section class="conversor">
+      <h2>Massa</h2>
+      <label>Quero converter:</label>
+      <input type="number" value="1">
+      <select>
+        <option>Libra (lb)</option>
+        <option>Quilograma (kg)</option>
+      </select>
+      <label>Para:</label>
+      <select>
+        <option>Quilograma (kg)</option>
+        <option>Grama (g)</option>
+      </select>
+      <input type="button" class="converter" value="Converter" onclick="converter(this)">
+      <div class="resultado">
+        <input type="text" value="aqui">
+      </div>
+      <a href="#">Não sei</a>
+    </section>
+
+    <!-- Área -->
+    <section class="conversor">
+      <h2>Área</h2>
+      <label>Quero converter:</label>
+      <input type="number" value="1">
+      <select>
+        <option>Terreno quadrado (yr²)</option>
+        <option>Metro quadrado (m²)</option>
+      </select>
+      <label>Para:</label>
+      <select>
+        <option>Metro quadrado (m²)</option>
+        <option>Hectare (ha)</option>
+      </select>
+      <input type="button" class="converter" value="Converter" onclick="converter(this)">
+      <div class="resultado">
+        <input type="text" value="aqui">
+      </div>
+      <a href="#">Não sei</a>
+    </section>
+
+    <!-- Velocidade -->
+    <section class="conversor">
+      <h2>Velocidade</h2>
+      <label>Quero converter:</label>
+      <input type="number" value="1">
+      <select>
+        <option>Milha por hora (mph)</option>
+        <option>km/h</option>
+      </select>
+      <label>Para:</label>
+      <select>
+        <option>km/h</option>
+        <option>m/s</option>
+      </select>
+      <input type="button" class="converter" value="Converter" onclick="converter(this)">
+      <div class="resultado">
+        <input type="text" value="resultado aqui">
+      </div>
+      <a href="#">Não sei</a>
+    </section>
+    
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
